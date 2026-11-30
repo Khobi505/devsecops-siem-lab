@@ -129,7 +129,7 @@ From the Windows host, I attempted SSH logins to `bbms` with a wrong password se
 
 The rule also maps to compliance controls such as PCI DSS 10.2.4 / 10.2.5 and NIST 800-53 AU.14 / AC.7.
 
-![Rule 2502 details with MITRE mapping](docs/phase1-wazuh/Wazuh_Alert_.png)
+![Rule 2502 details with MITRE mapping](docs/phase1-wazuh/Wazuh_Alert.png)
 
 ## Troubleshooting notes
 
