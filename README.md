@@ -103,9 +103,9 @@ sudo systemctl status wazuh-manager wazuh-indexer wazuh-dashboard --no-pager
 
 All three services report `active (running)`. In this lab the manager used about 1.0 GB of RAM and the indexer about 1.4 GB.
 
-![wazuh-manager and wazuh-indexer running](docs/phase1-wazuh/wazuh_installation_1_1.png)
+![wazuh-manager and wazuh-indexer running](docs/phase1-wazuh/wazuh_installation_1.png)
 
-![wazuh-indexer and wazuh-dashboard running](docs/phase1-wazuh/wazuh_installation_2_1.png)
+![wazuh-indexer and wazuh-dashboard running](docs/phase1-wazuh/wazuh_installation_2.png)
 
 ### 4. Open the dashboard
 
