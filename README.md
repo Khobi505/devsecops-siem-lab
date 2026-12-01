@@ -1,4 +1,3 @@
-# devsecops-siem-lab
 # DevSecOps Pipeline with SIEM Monitoring and Attack Detection
 
 A hands-on home lab, built step by step while learning, that combines a secure CI/CD pipeline with SIEM monitoring. Code is scanned and deployed to a Kubernetes cluster, and simulated attacks against it are detected and visualised in Wazuh and Splunk.
