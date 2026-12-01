@@ -140,7 +140,7 @@ The rule also maps to compliance controls such as PCI DSS 10.2.4 / 10.2.5 and NI
 1. Confirmed the services were healthy with `systemctl status`.
 2. Confirmed the dashboard was listening: `sudo ss -tlnp | grep 443` showed port 443 open on `0.0.0.0`.
 3. Confirmed it responded locally: `curl -k -I https://localhost` returned a `302` redirect to the login page.
-4. Since the server was healthy, the fault had to be between the host and the VM, so I tested connectivity from Windows with `ping` and `Test-NetConnection <ip> -Port 443`.
+4. Since the server was healthy, the fault had to be between the host and the VM, so I tested connectivity from Windows with `ping` and `Test-NetConnection 192.168.56.18 -Port 443`.
 
 **Root cause and fix:** _TODO: add what turned out to be the cause (for example: wrong IP address, host-only adapter settings, or browser issue) and what fixed it._
 
