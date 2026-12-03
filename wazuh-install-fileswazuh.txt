@@ -1,0 +1,36 @@
+wazuh-install-files/wazuh-passwords.txt
+# Admin user for the web user interface and Wazuh indexer. Use this user to log in to Wazuh dashboard
+  indexer_username: 'admin'
+  indexer_password: 'Dphl0qzqJZVUhMijfnj3g*S5yjyX4b*M'
+
+# Anomaly detection user for the web user interface
+  indexer_username: 'anomalyadmin'
+  indexer_password: 'q?e28U?N?.Hog9+RQOagO0DIUIepD9ww'
+
+# Wazuh dashboard user for establishing the connection with Wazuh indexer
+  indexer_username: 'kibanaserver'
+  indexer_password: 'p?6MhFQm4FFLGAN.D1NMl9w11BtiX4vr'
+
+# Regular Dashboard user, only has read permissions to all indices and all permissions on the .kibana index
+  indexer_username: 'kibanaro'
+  indexer_password: 'w7?Z.oQl2.yfOd84liI+cH..m9hjSU?*'
+
+# Filebeat user for CRUD operations on Wazuh indices
+  indexer_username: 'logstash'
+  indexer_password: '*oyLQHasG844Z9YwAw4sk9m1J7JzgR*w'
+
+# User with READ access to all indices
+  indexer_username: 'readall'
+  indexer_password: 'm4pF4yKr2mCkhT4msgK.7tXIipMqs?.B'
+
+# User with permissions to perform snapshot and restore operations
+  indexer_username: 'snapshotrestore'
+  indexer_password: 'oI4XK6?0JjF0EOG1a86TXbdJU9y81hgQ'
+
+# Password for wazuh API user
+  api_username: 'wazuh'
+  api_password: 'mGzdTs*o*YRE4dG*59KpgCLUWqi?4OaC'
+
+# Password for wazuh-wui API user
+  api_username: 'wazuh-wui'
+  api_password: 'eWVIlsjLHjAOOlScc?pr8XDfEye8BEG4'
