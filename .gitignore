@@ -5,4 +5,4 @@
 .env
 *.tfstate
 *.tfstate.backup
-*.wazuh-install-fileswazuh.txt
+/.wazuh-install-fileswazuh.txt
