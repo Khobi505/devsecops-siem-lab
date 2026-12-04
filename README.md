@@ -163,6 +163,7 @@ The rule also maps to compliance controls such as PCI DSS 10.2.4 / 10.2.5 and NI
 - Repeated the failed SSH logins from the Windows host. The same events that raised a Wazuh alert are now searchable in Splunk.
 - Wazuh matches events against ready-made rules, while Splunk gives access to the raw logs to search and shape.
 - The lab uses the 60-day Splunk Enterprise trial licence (500 MB/day indexing limit), which runs out around early February 2027.
+
 | Simulated activity | Splunk search | MITRE ATT&CK |
 |---|---|---|
 | Repeated failed SSH logins | `index=main source="/var/log/auth.log" "Failed password"` | T1110 Brute Force (Credential Access) |
