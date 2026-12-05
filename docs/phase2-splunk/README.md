@@ -91,15 +91,15 @@ index=main source="/var/log/auth.log" "Failed password"
 |---|---|---|
 | Repeated failed SSH logins | `index=main source="/var/log/auth.log" "Failed password"` | T1110 Brute Force |
 
-<!--
-DASHBOARD SECTION: uncomment and fill in once the dashboard is built.
+
 
 ## 6. Dashboard
 
 Saved the searches above as a dashboard called "SSH Failed Logins" with panels for failed logins by source IP and failed logins over time. The dashboard definition is exported to `splunk/dashboards/ssh-failed-logins.json`.
 
-![SSH Failed Logins dashboard](ssh_failed_logins_dashboard.png)
--->
+![SSH Failed Logins dashboard1](ssh_failed_logins_dashboard01.png)
+![SSH Failed Logins dashboard2](ssh_failed_logins_dashboard02.png)
+
 
 ## Troubleshooting notes
 
