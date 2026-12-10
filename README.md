@@ -168,7 +168,7 @@ The rule also maps to compliance controls such as PCI DSS 10.2.4 / 10.2.5 and NI
 |---|---|---|
 | Repeated failed SSH logins | `index=main source="/var/log/auth.log" "Failed password"` | T1110 Brute Force (Credential Access) |
  
-Full write-up with screenshots: [docs/phase2-splunk](docs/phase2-splunk/README.md)
+Full write-up with screenshots: [Moving to Phase 2](docs/phase2-splunk/README.md)
  
 ## Security notes
  

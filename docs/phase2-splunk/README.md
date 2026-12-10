@@ -121,3 +121,20 @@ Saved the searches above as a dashboard called "SSH Failed Logins" with panels f
 
 - No Splunk passwords, `user-seed.conf` files or licence files are stored in this repo.
 - Splunk Web runs over plain HTTP in this lab. That is acceptable on an isolated host-only network, but not for anything exposed beyond it.
+
+## Next: Phase 3 (Docker)
+ 
+Wazuh and Splunk are both watching `bbms`, so the lab now has monitoring but little to monitor. Phase 3 adds something worth defending: a containerised application.
+ 
+**Goal:** run a deliberately vulnerable web app in Docker and learn the container basics that the later phases build on.
+ 
+- Create a new `k8s-node` VM (4 GB RAM, about 50 GB disk) and install Docker Engine. This VM will also host k3s, Jenkins and Floci in later phases.
+- Run OWASP Juice Shop, an intentionally insecure web app, as a container.
+- Write my own `Dockerfile` and build an image, to understand layers, ports, volumes and container networking.
+- Install the Wazuh agent and Splunk Universal Forwarder on the new VM so container activity shows up in both SIEMs. Wazuh has a Docker monitoring module for container events.
+ 
+**Why this comes next:** the Docker image built here is what Phase 6 will scan for vulnerabilities in CI, what Phase 5 will deploy to Kubernetes, and what Phase 9 will attack from Kali.
+ 
+With 16 GB of RAM, Phase 3 will run only `wazuhserver` and `k8s-node` together, and leave `splunkserver` and `bbms` powered off unless needed.
+ 
+Full write-up with screenshots: [Moving to Phase 3](/docs/phase3-docker/README.md)
