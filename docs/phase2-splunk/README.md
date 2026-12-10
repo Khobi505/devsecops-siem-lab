@@ -121,3 +121,5 @@ Saved the searches above as a dashboard called "SSH Failed Logins" with panels f
 
 - No Splunk passwords, `user-seed.conf` files or licence files are stored in this repo.
 - Splunk Web runs over plain HTTP in this lab. That is acceptable on an isolated host-only network, but not for anything exposed beyond it.
+
+Full write-up with screenshots: [docs/phase3-splunk](docs/phase3-docker/README.md)
